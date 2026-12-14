@@ -1,0 +1,10 @@
+# Course checkpoint and full dataset, supplied separately
+/openclip.npz
+/data.csv
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Search outputs
+/results/
